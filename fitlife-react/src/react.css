@@ -1,0 +1,17 @@
+/* ===== React-специфичные компоненты: слайдер и аккордеон ===== */
+.slider { max-width: 760px; margin: 40px auto 0; padding: 26px; }
+.slide { margin: 0; min-height: 96px; }
+.slide-text { color: var(--text); font-size: 1.05rem; font-style: italic; }
+.slide-author { margin-top: 10px; color: var(--accent); font-weight: 600; font-size: .85rem; }
+.slider-nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 14px; }
+.slider-dots { display: flex; gap: 8px; }
+.dot { width: 9px; height: 9px; padding: 0; border: none; border-radius: 50%; background: #2c2c2c; cursor: pointer; }
+.dot.on { background: var(--accent); }
+.faq-q {
+  width: 100%; display: flex; justify-content: space-between; gap: 10px;
+  background: none; border: none; cursor: pointer;
+  color: var(--text); font: inherit; font-weight: 700; font-size: .95rem; text-align: left;
+}
+.faq-q::after { content: '+'; color: var(--accent); font-weight: 700; }
+.faq-item.open .faq-q::after { content: '–'; }
+.faq-a { margin: 8px 0 0; color: var(--muted); font-size: .85rem; }

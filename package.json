@@ -1,0 +1,15 @@
+{
+  "name": "fitlife",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix fitlife-react install",
+    "build": "npm --prefix fitlife-react run build",
+    "start": "node server/src/index.js",
+    "test:unit": "npm --prefix fitlife-react test",
+    "test:api": "npm --prefix server test",
+    "test:e2e": "npm --prefix fitlife-react run test:e2e",
+    "test": "npm run test:unit && npm run test:api",
+    "test:all": "npm run test && npm run test:e2e"
+  }
+}
